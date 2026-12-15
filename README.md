@@ -1,80 +1,49 @@
-
-
 <div align="center">
-
-<img src="./banner_github_optimizado(1).gif" alt="Pétalos de florecillas" width="100%" />
-
-# ⛓ JAVIER ⛓
-
-**DESARROLLADOR WEB EN FORMACIÓN**
-
-*Nunca dejar las cosas a medias*
-
+  <img src="assets/banner.png" alt="ZERETH.DEV — Canta y ríe ante las dificultades" width="100%" />
 </div>
 
----
+# ZERETH.DEV
 
-## ☨ Sobre mi
+**Full-stack developer in training · JavaScript / TypeScript**
 
-Estudiante de **Desarrollo de Aplicaciones Web (DAW)**.
+Second-year DAW student based in Alcalá de Henares, Spain. I build with Angular, TypeScript, Node.js and Express, and I am developing a complementary foundation in Java/Spring Boot, SQL and software design. I like understanding how things work and learning in public.
 
-Interesado en el desarrollo de paginas web funcionales.
-
-Aprendiendo, experimentando y construyendo proyectos para mejorar como desarrollador.
+*Canta y ríe ante las dificultades.*
 
 ---
 
-## ☩ ARSENAL
+## Focus
 
-**BACKEND**
-- Java
-- Spring
-- Node.js
-- Python · Basic
+My main specialization is the JavaScript/TypeScript ecosystem: Angular for interfaces, Node.js and Express for APIs, MongoDB for persistence. I am currently learning JPA/Hibernate and working on my SQL skills. Looking for junior full-stack or frontend opportunities in Spain or remote.
 
-**FRONTEND**
-- HTML5
-- Thymeleaf
-- React
-- Angular
+## Tech map
 
-**DATABASES**
-- MongoDB
-- SQL
+**Working stack — used in my own builds**
+TypeScript · JavaScript · Angular · Node.js · Express.js · HTML5 · CSS3 · MongoDB · Git · GitHub
 
-**TOOLS**
-- Git
-- GitHub
+**Coursework — classroom projects and exercises**
+Java · Spring Boot · JDBC · REST architecture · Thymeleaf · SQL (H2) · Python fundamentals (Cisco Python Essentials 1 & 2) · React · Bootstrap 5
 
----
+**Currently learning**
+JPA/Hibernate · SQL data modelling
 
-## ☩ PROYECTOS
+**Tools present in my projects**
+Docker Compose · Zod · Vitest · Vite · Zustand · Mongoose · JWT
 
+Astro and Cloudflare are intentionally omitted: I have no hands-on work of my own with them yet.
 
-**[cita-previa-sede2](https://github.com/zereth070-art/cita-previa-sede2)** — Proyecto intermodular: asistente de cita previa en atención primaria (Bootstrap 5).
+## Currently building
 
-**[nexus-Disenio](https://github.com/zereth070-art/nexus-Disenio)** — Práctica de maquetación con Bootstrap 5 y Sass.
+**[asociaciones](https://github.com/Zereth013/asociaciones)** — Foundation for an associations management platform, inspired by a local scout group. npm workspaces with an Angular 22 web app and an Express 5 API; Zod-validated configuration, MongoDB connection retries and Docker Compose for local development. The architectural decision — modular monolith over microservices — is recorded in [ADR 0001](https://github.com/Zereth013/asociaciones/blob/main/docs/adr/0001-monolito-modular.md).
 
----
+Status: architecture, health endpoint and landing shell are in place; domain features are next.
 
-## ☩ FORMACIÓN
+Classroom exercises remain in this account as a learning record. I do not present them as personal projects.
 
-- **DAW — Desarrollo de Aplicaciones Web** (en curso): Java, Spring Boot, bases de datos y desarrollo front.
-- Aquí iré añadiendo los **cursos que vaya haciendo:**.
-- **FreecodeCamp**:
--  Responsive Web Design Certification: https://www.freecodecamp.org/learn/responsive-web-design-v9/
-- JavaScript Certification: https://www.freecodecamp.org/learn/javascript-v9/
-- Python Certification: https://www.freecodecamp.org/learn/python-v9/
-- **Cisco**:
-- Fundamentos de Python 1:https://www.netacad.com/es/courses/python-essentials-1?courseLang=es-XL
-- Prácticas y ejercicios: carpeta [`ejercicios/`](./ejercicios/).
+## Contact
 
----
+- Email: zereth070@gmail.com
+- LinkedIn: *add profile URL*
+- GitHub: [@Zereth013](https://github.com/Zereth013)
 
-<div align="center">
-
-`Cada día avanzando un poco.`
-
-†
-
-</div>
+Open to junior full-stack and frontend roles.
